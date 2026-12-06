@@ -15,6 +15,8 @@ export const config = {
   isTest,
   port: Number(process.env.PORT) || 4000,
   mongoUrl: required('MONGO_URL', isTest ? 'mongodb://127.0.0.1:27017/snip_test' : 'mongodb://127.0.0.1:27017/snip'),
+  // Database name, so one Atlas cluster (one connection string) can serve several apps.
+  mongoDbName: process.env.MONGO_DB_NAME || undefined,
   redisUrl: required('REDIS_URL', 'redis://127.0.0.1:6379'),
   // Public origin used to build short links. Render sets RENDER_EXTERNAL_URL automatically.
   publicUrl: (process.env.PUBLIC_URL || process.env.RENDER_EXTERNAL_URL || `http://localhost:${Number(process.env.PORT) || 4000}`).replace(/\/$/, ''),

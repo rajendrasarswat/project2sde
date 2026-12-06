@@ -14,7 +14,7 @@ import { startClickWorker } from './worker.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 async function main() {
-  await mongoose.connect(config.mongoUrl);
+  await mongoose.connect(config.mongoUrl, { dbName: config.mongoDbName });
   const redis = createRedis();
   await redis.ping();
   console.log('MongoDB and Redis connected');

@@ -28,7 +28,7 @@ export function startClickWorker({ redis, concurrency = 2 }) {
 
 // `npm run worker` runs it as its own process (scale web and worker independently).
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
-  await mongoose.connect(config.mongoUrl);
+  await mongoose.connect(config.mongoUrl, { dbName: config.mongoDbName });
   const redis = createRedis();
   const worker = startClickWorker({ redis });
   console.log('Click worker started');
