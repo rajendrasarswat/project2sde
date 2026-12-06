@@ -4,7 +4,7 @@ A production-style URL shortener. Short links redirect from a Redis cache. Every
 
 **Stack:** Node.js · Express 5 · MongoDB · Redis · BullMQ · React 19 · Tailwind CSS · Vitest · Docker · GitHub Actions
 
-**Live demo:** _add your Render URL here_
+**Live demo:** https://snip-cudi.onrender.com (free tier: the first request after ~15 idle minutes takes about 50 s while the server wakes up)
 
 ## Features
 
