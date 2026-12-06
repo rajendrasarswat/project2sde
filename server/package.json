@@ -1,0 +1,38 @@
+{
+  "name": "snip-server",
+  "version": "1.0.0",
+  "description": "Snip API, redirect service and analytics worker",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "worker": "node src/worker.js"
+  },
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^5.81.6",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.12",
+    "ua-parser-js": "^1.0.42",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "autocannon": "^9.0.0",
+    "supertest": "^7.3.2",
+    "vitest": "^3.2.7"
+  }
+}

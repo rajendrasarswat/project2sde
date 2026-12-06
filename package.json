@@ -1,0 +1,17 @@
+{
+  "name": "snip",
+  "private": true,
+  "description": "URL shortener with Redis caching, rate limiting and BullMQ click analytics — MERN",
+  "scripts": {
+    "install:all": "npm ci --prefix server && npm ci --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "worker": "npm run worker --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server",
+    "bench": "node server/scripts/bench-redirect.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
